@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container {
+        height: 800px;
+        width: 800px;
+        background-color: rgb(26, 25, 25);
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+
+
+
+    }
+
+    * {
+        background-color: black;
+
+    }
+
+    .circle {
+        border-radius: 50%;
+        background-color: rgb(66, 66, 120);
+        height: 120px;
+        width: 120px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 2;
+
+
+
+    }
+
+    .sun {
+        border-radius: 50%;
+        height: 500px;
+        width: 500px;
+
+        background-color: rgb(26, 25, 25);
+
+        animation: spin 4s linear infinite;
+
+
+
+    }
+
+    @keyframes spin {
+        from {
+            transform: rotate(0deg);
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    .planet {
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        background-color: rgb(168, 168, 120);
+        box-shadow: 4px 4px 4px rgba(246, 243, 243, 0.9);
+        animation: pulse 2s infinite;
+
+    }
+
+    @keyframes pulse {
+
+        0%,
+        100% {
+            transform: scale(1);
+            box-shadow: 0 0 25px rgba(59, 138, 255, 0.8);
+        }
+
+        50% {
+            transform: scale(1.1);
+            box-shadow: 0 0 50px rgba(59, 138, 255, 1);
+        }
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div class="circle"></div>
+        <div class="sun">
+            <div class="planet"></div>
+        </div>
+    </div>
+</body>
+
+</html>

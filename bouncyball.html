@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bouncing Ball</title>
+    <style>
+        .parent {
+            height: 800px;
+            border: 1px solid black;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ball {
+            background-color: red;
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite ease-in-out;
+        }
+
+        .line {
+            border: 2px solid black;
+            height: 10px;
+            width: 800px;
+            position: absolute;
+            bottom: 100px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        @keyframes bounce {
+            0% {
+                top: 0;
+            }
+
+            50% {
+                top: 600px;
+            }
+
+            100% {
+                top: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent">
+        <div class="ball"></div>
+        <div class="line"></div>
+    </div>
+</body>
+
+</html>
